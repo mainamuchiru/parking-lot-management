@@ -1,4 +1,6 @@
-#!/home/maina-muchiru/Documents/moringa-content/5module/Week5/parking-lot-management/venv/bin/python3
+#!/bin/sh
+'''exec' "/home/student/Desktop/Flask Folder/parking-lot-management/venv/bin/python3" "$0" "$@"
+' '''
 # -*- coding: utf-8 -*-
 import re
 import sys
