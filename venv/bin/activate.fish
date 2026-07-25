@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV /home/maina-muchiru/Documents/moringa-content/5module/Week5/parking-lot-management/venv
+set -gx VIRTUAL_ENV '/home/student/Desktop/Flask Folder/parking-lot-management/venv'
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH
